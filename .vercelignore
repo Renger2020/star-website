@@ -1,0 +1,10 @@
+# Vercel CLI 上传时忽略的目录：只上传运行所需文件，避免把构建产物和文档截图一起上传
+.next/
+out/
+node_modules/
+tmp/
+coverage/
+test-results/
+playwright-report/
+docs/
+.git/

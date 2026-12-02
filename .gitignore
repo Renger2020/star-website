@@ -39,3 +39,6 @@ test-results/
 
 # 本地验证产物（截图、临时脚本）
 tmp/
+
+.vercel
+.env*
