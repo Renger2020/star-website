@@ -204,6 +204,8 @@ E2E 使用本机已安装的 Edge（`channel: "msedge"`），无需额外下载�
 
 ## 部署到 Vercel
 
+> 日常提交、推送、网络问题排查（含 GitHub DNS 污染的判断方法）见 [部署与协作手册](docs/部署与协作手册.md)。
+
 1. 推送到 Git 仓库并在 Vercel 导入项目；
 2. 环境变量设置 `NEXT_PUBLIC_SITE_URL` 为正式域名；
 3. 构建命令 `pnpm build`（`vercel.json` 已声明），安装命令 `pnpm install`；
