@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="星海邮局">
+  <rect width="64" height="64" rx="14" fill="#0B0A1F" />
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13" fill="none" stroke="#E8C87E" stroke-opacity="0.35" stroke-width="1.5" />
+  <path
+    d="M32 11 L37.2 26.8 L53 32 L37.2 37.2 L32 53 L26.8 37.2 L11 32 L26.8 26.8 Z"
+    fill="#E8C87E"
+  />
+  <circle cx="32" cy="32" r="2.6" fill="#0B0A1F" />
+</svg>
